@@ -1,0 +1,26 @@
+﻿pyinstaller : 302 INFO: PyInstaller: 6.19.0, contrib hooks: 2026.2
+所在位置 行:1 字符: 1
++ pyinstaller --clean main.spec 2>&1 | Out-File -Encoding utf8 buildlog ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (302 INFO: PyIns...b hooks: 2026.2:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+303 INFO: Python: 3.11.4
+325 INFO: Platform: Windows-10-10.0.26200-SP0
+325 INFO: Python environment: C:\Program Files\Python311
+329 INFO: Removing temporary files and cleaning cache in C:\Users\lugui\AppData\Local\pyinstaller
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Program Files\Python311\Scripts\pyinstaller.exe\__main__.py", line 7, in <module>
+  File "C:\Program Files\Python311\Lib\site-packages\PyInstaller\__main__.py", line 231, in _console_script_run
+    run()
+  File "C:\Program Files\Python311\Lib\site-packages\PyInstaller\__main__.py", line 215, in run
+    run_build(pyi_config, spec_file, **vars(args))
+  File "C:\Program Files\Python311\Lib\site-packages\PyInstaller\__main__.py", line 70, in run_build
+    PyInstaller.building.build_main.main(pyi_config, spec_file, **kwargs)
+  File "C:\Program Files\Python311\Lib\site-packages\PyInstaller\building\build_main.py", line 1275, in main
+    build(specfile, distpath, workpath, clean_build)
+  File "C:\Program Files\Python311\Lib\site-packages\PyInstaller\building\build_main.py", line 1170, in build
+    os.remove(f)
+PermissionError: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\lugui\\Desktop\\14.4\\build\\main\\main.pkg'
